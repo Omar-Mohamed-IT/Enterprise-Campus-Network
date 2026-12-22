@@ -3,7 +3,7 @@
 A small campus network built in Cisco Packet Tracer 8.2.2 to practise enterprise switching, gateway redundancy, routing and internet access.
 
 ## Topology
-![Topology](topology.png)
+![Topology](enterprise-campus-network/topology.png)
 
 | Layer | Devices |
 |---|---|
